@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Drippy's Finance Company</title>
+  <meta name="description" content="Drippy's Finance Company — small, flexible loans for individuals and small businesses." />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>Drippy's Finance Company</h1>
+        <p class="tagline">Small loans. Big impact.</p>
+      </div>
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h2>Accessible micro‑loans for people and small businesses</h2>
+        <p>Fast approvals. Fair terms. Real understanding — we bridge the gap left by large banks for small-time borrowers.</p>
+        <a class="btn primary" href="#contact">Loan Inquiry</a>
+      </div>
+      <div class="hero-box">
+        <div class="stat">
+          <h3>Fast</h3>
+          <p>Quick decisions to meet urgent needs.</p>
+        </div>
+        <div class="stat">
+          <h3>Fair</h3>
+          <p>Transparent terms and honest service.</p>
+        </div>
+        <div class="stat">
+          <h3>Local</h3>
+          <p>Built for our community.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <section id="about" class="container section">
+    <h2>About Drippy's Finance Company</h2>
+    <p>At <strong>Drippy's Finance Company</strong>, we believe that financial empowerment should be accessible to everyone — not just those already served by major banks. We specialize in providing small, flexible loans to individuals and small businesses who need quick and reliable financial assistance to meet urgent needs or seize new opportunities.</p>
+    <p>Large financial institutions often overlook everyday people with modest borrowing requirements. That’s where we step in — <strong>bridging the gap</strong> between communities and the support they deserve. Our approach is simple: fast approval, fair terms, and genuine understanding of your situation. Whether it's for education, emergencies, or business growth, Drippy's Finance is here to help you move forward confidently.</p>
+  </section>
+
+  <section id="services" class="container section">
+    <h2>Our Services</h2>
+    <ul class="services-list">
+      <li><strong>Personal Micro‑loans</strong> — short-term loans to cover urgent needs.</li>
+      <li><strong>Small Business Loans</strong> — working capital for micro-entrepreneurs.</li>
+      <li><strong>Budgeting Advice</strong> — practical guidance to help manage repayments.</li>
+      <li><strong>Flexible Repayments</strong> — repayment plans tailored to your cash flow.</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="container section contact-section">
+    <h2>Contact & Loan Inquiry</h2>
+    <p>If you'd like to apply for a loan or ask about our services, reach out:</p>
+    <ul class="contact-list">
+      <li>Email: <a href="mailto:drippyfinance@outlook.com">drippyfinance@outlook.com</a></li>
+      <li>Phone: <a href="tel:+67581870360">+675 81870360</a></li>
+    </ul>
+
+    <div class="contact-card">
+      <h3>Quick Inquiry</h3>
+      <form onsubmit="submitForm(event)">
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" placeholder="Your full name" required>
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" type="tel" placeholder="+675 ..." required>
+        <label for="amount">Loan amount (PGK)</label>
+        <input id="amount" name="amount" type="number" placeholder="Amount you need" required>
+        <label for="message">Brief reason / purpose</label>
+        <textarea id="message" name="message" rows="4" placeholder="Why do you need this loan?" required></textarea>
+        <button class="btn primary" type="submit">Send Inquiry</button>
+      </form>
+      <p class="muted">This form sends your details to your email when deployed. Locally it will show a preview.</p>
+      <div id="formResult" class="form-result" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Drippy's Finance Company — Serving our community.</p>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
